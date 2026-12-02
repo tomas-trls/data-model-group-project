@@ -1,7 +1,8 @@
-pandas
+pandas<3
 numpy
 matplotlib
 seaborn
 scikit-learn
 jupyter
 nbstripout
+country_converter
