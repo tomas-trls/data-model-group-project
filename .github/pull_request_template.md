@@ -1,4 +1,4 @@
-<!-- Title must start with the Trello code, e.g. [BA-0004] Handle missing values -->
+<!-- Title must start with the Trello code, e.g. [BA-0004] Handle missing values, or with [fix] + what it fixes, e.g. [fix] Broken plt.show() line in W2 -->
 
 ## What changed
 <!-- One or two sentences -->
@@ -10,7 +10,7 @@
 <!-- Your review pair: Xuan→Kana · Kana→Tomas · Tomas→Andrea · Andrea→Xuan -->
 
 ## Checklist
-- [ ] PR title starts with `[BA-XXXX]`
+- [ ] PR title starts with `[BA-XXXX]` or `[fix]`
 - [ ] CI is green (notebooks run top to bottom)
 - [ ] Key code cells are commented
 - [ ] Markdown explains what was done and why
