@@ -6,3 +6,5 @@ scikit-learn
 jupyter
 nbstripout
 country_converter
+nltk
+wordcloud

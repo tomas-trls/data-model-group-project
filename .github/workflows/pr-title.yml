@@ -6,17 +6,17 @@ on:
 
 jobs:
   ticket-code:
-    name: Ticket code in title
+    name: Ticket code or [fix] in title
     runs-on: ubuntu-latest
     steps:
-      - name: Check the title starts with a Trello ticket code [BA-XXXX]
+      - name: Check the title starts with a Trello ticket code [BA-XXXX] or [fix]
         env:
           TITLE: ${{ github.event.pull_request.title }}
         run: |
-          pattern='^\[BA-[0-9]{4}\] .+'
+          pattern='^(\[BA-[0-9]{4}\]|\[fix\]) .+'
           if [[ "$TITLE" =~ $pattern ]]; then
             echo "OK: $TITLE"
           else
-            echo "::error::PR title must start with the Trello ticket code, e.g. '[BA-0004] Handle missing values'. Got: '$TITLE'"
+            echo "::error::PR title must start with a Trello ticket code, e.g. '[BA-0004] Handle missing values', or with [fix] followed by what it fixes, e.g. '[fix] Broken plt.show() line in W2'. Got: '$TITLE'"
             exit 1
           fi
