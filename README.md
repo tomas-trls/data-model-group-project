@@ -26,9 +26,8 @@ final/            merged master notebook for submission
 git clone https://github.com/tomas-trls/data-model-group-project.git
 cd data-model-group-project
 pip install -r requirements.txt
-nbstripout --install
 ```
-`nbstripout` removes notebook outputs on commit so merges don't conflict.
+Notebook outputs are kept in commits so the submitted notebook shows its results. Do not run `nbstripout --install`; if you did before, run `nbstripout --uninstall`.
 
 ## Workflow
 Every piece of work has a Trello ticket with a unique code, e.g. **[BA-0004]**.
