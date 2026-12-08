@@ -36,6 +36,7 @@ Every piece of work has a Trello ticket with a unique code, e.g. **[BA-0004]**.
 1. Move your Trello card to **In Progress**.
 2. Create a branch named after the code: `git checkout -b BA-0004-handle-missing-values`.
 3. Open a pull request whose title **starts with the code**: `[BA-0004] Handle missing values`.
+   Small fixes with no ticket can start with `[fix]` and explain the fix instead: `[fix] Broken plt.show() line in W2`.
 4. CI must pass and your review pair must approve before merging.
 5. Merge, then move the Trello card to **Done**.
 6. Never push directly to `main`.
@@ -43,7 +44,7 @@ Every piece of work has a Trello ticket with a unique code, e.g. **[BA-0004]**.
 ## CI/CD (GitHub Actions)
 | Check | When | What it does |
 |---|---|---|
-| **Ticket code in title** | every PR | Blocks the merge unless the title starts with `[BA-XXXX] ` |
+| **Ticket code in title** | every PR | Blocks the merge unless the title starts with `[BA-XXXX] ` or `[fix] ` |
 | **Lint and run notebooks** | every PR + push to `main` | Flags syntax errors and undefined names, runs every notebook top to bottom, checks the final word count ≤ 3,000 (appendices excluded) |
 | **Build submission** | push to `main` | Executes the final notebook and uploads the run `.ipynb` + HTML as a downloadable artifact |
 
