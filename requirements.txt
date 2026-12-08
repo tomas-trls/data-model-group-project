@@ -7,3 +7,4 @@ jupyter
 nbstripout
 country_converter
 nltk
+wordcloud
